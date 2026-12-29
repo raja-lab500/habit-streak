@@ -11,6 +11,7 @@ A small, offline Android app for building daily habits. Tick off what you did to
 
 ## Table of contents
 
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Tech stack](#tech-stack)
 - [Project structure](#project-structure)
@@ -24,6 +25,17 @@ A small, offline Android app for building daily habits. Tick off what you did to
 - [Contributing](#contributing)
 - [Changelog](#changelog)
 - [License](#license)
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/today.jpg" width="23%" alt="Today screen" />
+  <img src="docs/screenshots/habits.jpg" width="23%" alt="Habits screen" />
+  <img src="docs/screenshots/stats.jpg" width="23%" alt="Stats screen" />
+  <img src="docs/screenshots/settings.jpg" width="23%" alt="Settings screen" />
+</p>
+
+Today, Habits, Stats and Settings (taken on a real phone).
 
 ## Features
 
