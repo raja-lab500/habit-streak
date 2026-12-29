@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+**/build/
+captures/
+.cxx/
+*.hprof
+
+# Local configuration (SDK paths and machine-specific settings)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.navigation/
+
+# Build outputs (the APK is shared through a download link, not the repository)
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Signing material (never commit keystores or their passwords)
+*.jks
+*.keystore
+keystore.properties
+
+# Kotlin and misc
+.kotlin/
+out/
+.DS_Store
