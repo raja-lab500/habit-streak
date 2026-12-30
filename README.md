@@ -115,6 +115,8 @@ Run them with `./gradlew testDebugUnitTest`. The tests run on the JVM and do not
 
 ## Download
 
+Download the latest debug APK: [apk/habit-streak-v1.0.0-debug.apk](https://github.com/raja-lab500/habit-streak/raw/main/apk/habit-streak-v1.0.0-debug.apk). It is a debug build, so to sideload it, allow installs from unknown sources on your phone when Android asks.
+
 Debug build of version 1.0.0 (APK, for installing on Android devices):
 
 [Download the v1.0.0 debug APK from Google Drive](https://drive.google.com/file/d/14SREffCCr2cHwWUPH-d0z8rkm_dvkQSh/view?usp=drivesdk)
